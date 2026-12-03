@@ -5,10 +5,24 @@
 🇫🇷 *Étudiant en IA & Ingénierie des Données — je conçois des systèmes d'IA qui tournent en production.*
 
 - 🎓 Licence d'Excellence in **Artificial Intelligence & Data Engineering** — Université Ibn Tofaïl, Morocco
+- 🔭 Currently building **Jarvis — my own agentic AI agency**
 - 🧠 Working on **LLM agents, NLP, computer vision and automation pipelines**
 - 🏆 **3rd place** — NASA International Space Apps Challenge (team lead)
 - 🎤 AI speaker for student audiences of 80–120 people
 - 🌍 French · English (C2) · Arabic
+
+---
+
+## 🔭 Currently building — Jarvis, my agentic AI agency
+
+A self-hosted agency of **11 specialized AI agents + a pilot**, run like a real team:
+
+- 📨 **Requests come in through Telegram** — the pilot frames each mission and hands it to the right specialist agent
+- 📋 **Missions are queued** and every deliverable is checked by scripts before it goes out
+- 🧪 A dedicated QA step challenges the result before delivery
+- 💸 **Built-in cost guard** — model spend is tracked and capped, with automatic fallback to free models
+
+`Hermes Agent` · `OpenRouter` · `Telegram` · `Python` · `Linux VPS` &nbsp;—&nbsp; *private repo, in active development*
 
 ---
 
@@ -29,10 +43,6 @@ NLP (Transformers) + DBSCAN clustering on 1,000+ ITSM tickets/week → **75% of 
 
 **LLM editorial pipeline — MSI Digital Consulting** (internship)
 24 n8n workflows in production, a chain of 5 specialized LLM agents guarded by 12 deterministic checks, FinOps tracking of every LLM call. Idea → published WordPress draft in **74 seconds**.
-
-**Jarvis — personal multi-agent system** (private repo)
-Self-hosted agency of 11 specialized AI agents: requests arrive via Telegram, a pilot agent routes them, scripts check every deliverable, and cost guards keep the bill under control.
-
 ---
 
 ## 🧰 Tech stack
